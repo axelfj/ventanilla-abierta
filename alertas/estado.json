@@ -1,0 +1,36 @@
+{
+ "generado": "2026-12-12T05:55:24Z",
+ "fuentes": {
+  "imn": {
+   "ok": true,
+   "alertas": 0,
+   "revisado": "2026-12-12T05:55:24Z"
+  },
+  "rsn": {
+   "ok": true,
+   "alertas": 6,
+   "revisado": "2026-12-12T05:55:24Z"
+  },
+  "usgs": {
+   "ok": true,
+   "alertas": 0,
+   "revisado": "2026-12-12T05:55:24Z"
+  },
+  "gdacs": {
+   "ok": true,
+   "alertas": 1,
+   "revisado": "2026-12-12T05:55:24Z"
+  },
+  "cnfl": {
+   "ok": true,
+   "alertas": 9,
+   "revisado": "2026-12-12T05:55:24Z"
+  },
+  "jasec": {
+   "ok": false,
+   "alertas": 0,
+   "revisado": "2026-12-12T05:55:24Z",
+   "error": "URLError: <urlopen error timed out>"
+  }
+ }
+}

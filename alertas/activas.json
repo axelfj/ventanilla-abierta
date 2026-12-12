@@ -1,0 +1,389 @@
+{
+ "generado": "2026-12-12T05:55:24Z",
+ "alertas": [
+  {
+   "id": "cnfl-6226-002-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Alajuela- la Guácima (parcial), San José-mora-ciudad Colón",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-002-2027.",
+   "inicio": "2027-01-13T14:00:00Z",
+   "fin": "2027-01-13T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José-mora-ciudad Colón",
+    "canton": "Alajuela- la Guácima (parcial)",
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6226-001-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: , Cartago- la Unión- San Rafael (parcial), Montes de Oca-san Rafael, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-001-2027.",
+   "inicio": "2027-01-12T14:00:00Z",
+   "fin": "2027-01-12T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Montes de Oca-san Rafael",
+    "distritos": [
+     "Cartago- la Unión- San Rafael (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6226-175-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: San Rafael (parcial), Escazu, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-175-2026.",
+   "inicio": "2026-12-17T14:00:00Z",
+   "fin": "2026-12-17T21:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Escazu",
+    "distritos": [
+     "San Rafael (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6226-176-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: San Josecito (parcial), Alajuelita, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-176-2026.",
+   "inicio": "2026-12-17T14:00:00Z",
+   "fin": "2026-12-17T20:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Alajuelita",
+    "distritos": [
+     "San Josecito (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6226-167-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Brasil (parcial), Mora, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-167-2026.",
+   "inicio": "2026-12-16T14:00:00Z",
+   "fin": "2026-12-16T21:30:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Mora",
+    "distritos": [
+     "Brasil (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6211-021-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: San Miguel (parcial), Desamparados, San José",
+   "descripcion": "Construcción de obras eléctricas. Número de suspensión: 6211-021-2026.",
+   "inicio": "2026-12-16T14:00:00Z",
+   "fin": "2026-12-16T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Desamparados",
+    "distritos": [
+     "San Miguel (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6205-201-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: San Antonio (parcial), Belén, Heredia",
+   "descripcion": "Obras por contrato de redes eléctricas. Número de suspensión: 6205-201-2026.",
+   "inicio": "2026-12-15T14:00:00Z",
+   "fin": "2026-12-15T23:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "Heredia",
+    "canton": "Belén",
+    "distritos": [
+     "San Antonio (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6205-200-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Pavas (parcial), Central, San José",
+   "descripcion": "Obras por contrato de redes eléctricas. Número de suspensión: 6205-200-2026.",
+   "inicio": "2026-12-15T13:30:00Z",
+   "fin": "2026-12-15T23:30:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Central",
+    "distritos": [
+     "Pavas (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "cnfl-6205-194-2026",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Pavas (parcial), Central, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6205-194-2026.",
+   "inicio": "2026-12-13T13:30:00Z",
+   "fin": "2026-12-13T23:30:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Central",
+    "distritos": [
+     "Pavas (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-09-de-diciembre-del-2026-8-06-pm-mag-4-9-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 4,9 Mw, 09 de diciembre del 2026, 8:06 pm",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 09 de diciembre del 2026. Hora Local: 8:06 pm. Localización: 6 km al Noreste de San Ramon, Alajuela Coordenadas: 10,129 y -84,434. Profundidad: 73 km. Magnitud: 4,9 Mw. Intensidades: Sentido en: Valle Central y Guanacaste. Origen: Subducción de la placa Coco (deformación interna de la placa coco a profundidad > 35km). En…",
+   "inicio": "2026-12-10T02:13:25Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-09-de-diciembre-del-2026-8-06-pm-mag-4-9-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-09-de-diciembre-del-2026-9-50-am-mag-3-6-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,6 Mw, 09 de diciembre del 2026, 9:50 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 09 de diciembre del 2026. Hora Local: 9:50 am. Localización: 6 km al Este de Las Juntas, Abangares Coordenadas: 10,304 y -84,916. Profundidad: 3 km. Magnitud: 3,6 Mw. Intensidades: Sentido en: Zona Norte. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta localización se pudiero…",
+   "inicio": "2026-12-09T16:47:19Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-09-de-diciembre-del-2026-9-50-am-mag-3-6-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-08-de-diciembre-del-2026-11-18-pm-mag-3-0-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,0 Mw, 08 de diciembre del 2026, 11:18 pm",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 08 de diciembre del 2026. Hora Local: 11:18 pm. Localización: 3 km al Este de San Pablo, Leon Cortes Coordenadas: 9,703 y -84,016. Profundidad: 8 km. Magnitud: 3,0 Mw. Intensidades: Sentido en: San Pablo de León Cortés. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta localiza…",
+   "inicio": "2026-12-08T22:32:54Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-08-de-diciembre-del-2026-11-18-pm-mag-3-0-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-08-de-diciembre-del-2026-8-41-am-mag-3-1-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,1 Mw, 08 de diciembre del 2026, 8:41 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 08 de diciembre del 2026. Hora Local: 8:41 am. Localización: 5 km al Noreste de Las Juntas, Abangares Coordenadas: 10,308 y -84,923. Profundidad: 5 km. Magnitud: 3,1 Mw. Intensidades: Sentido en: Las Juntas de Abangares. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta localiz…",
+   "inicio": "2026-12-08T16:30:54Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-08-de-diciembre-del-2026-8-41-am-mag-3-1-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-07-de-diciembre-del-2026-12-28-am-mag-3-2-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,2 Mw, 07 de diciembre del 2026, 12:28 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 07 de diciembre del 2026. Hora Local: 12:28 am. Localización: 4 km al Sur de Cobano, Puntarenas Coordenadas: 9,658 y -85,101. Profundidad: 10 km. Magnitud: 3,2 Mw. Intensidades: Sentido en: Las Delicias de Cóbano. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta localización s…",
+   "inicio": "2026-12-08T16:29:27Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-07-de-diciembre-del-2026-12-28-am-mag-3-2-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "rsn-sismo-05-de-diciembre-del-2026-12-41-am-mag-3-3-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,3 Mw, 05 de diciembre del 2026, 12:41 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 05 de diciembre del 2026. Hora Local: 12:41 am. Localización: 4 km al Este de Cobano, Puntarenas Coordenadas: 9,696 y -85,072. Profundidad: 14 km. Magnitud: 3,3 Mw. Intensidades: Sentido en: Montezuma. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta localización se pudieron h…",
+   "inicio": "2026-12-05T19:18:55Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-05-de-diciembre-del-2026-12-41-am-mag-3-3-mw",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  },
+  {
+   "id": "gdacs-DR1027449",
+   "tipo": "clima",
+   "titulo": "Sequía que incluye a Costa Rica (alerta naranja de GDACS)",
+   "descripcion": "Resumen internacional de la ONU y la Unión Europea, en inglés: Drought is on going in Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",
+   "inicio": "2026-04-21T00:00:00Z",
+   "fin": "2026-12-10T00:00:00Z",
+   "severidad": "moderada",
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "gdacs",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449",
+    "recuperado": "2026-12-12T05:55:24Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2026-12-12T05:55:24Z"
+  }
+ ]
+}
