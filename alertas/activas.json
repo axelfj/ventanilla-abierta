@@ -1,0 +1,295 @@
+{
+ "generado": "2027-01-02T15:25:12Z",
+ "alertas": [
+  {
+   "id": "cnfl-6226-007-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Barrio Jesús (parcial), Santa Barbara, Heredia",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-007-2027.",
+   "inicio": "2027-01-22T14:00:00Z",
+   "fin": "2027-01-22T21:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "Heredia",
+    "canton": "Santa Barbara",
+    "distritos": [
+     "Barrio Jesús (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6226-003-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Río Segundo (parcial), Santa Barbara/alajuela, Heredia",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-003-2027.",
+   "inicio": "2027-01-20T14:00:00Z",
+   "fin": "2027-01-20T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "Heredia",
+    "canton": "Santa Barbara/alajuela",
+    "distritos": [
+     "Río Segundo (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6226-004-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Brasil (parcial), Santa Ana, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-004-2027.",
+   "inicio": "2027-01-14T14:00:00Z",
+   "fin": "2027-01-14T21:30:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Santa Ana",
+    "distritos": [
+     "Brasil (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6226-002-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Alajuela- la Guácima (parcial), San José-mora-ciudad Colón",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-002-2027.",
+   "inicio": "2027-01-13T14:00:00Z",
+   "fin": "2027-01-13T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José-mora-ciudad Colón",
+    "canton": "Alajuela- la Guácima (parcial)",
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6226-001-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: , Cartago- la Unión- San Rafael (parcial), Montes de Oca-san Rafael, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-001-2027.",
+   "inicio": "2027-01-12T14:00:00Z",
+   "fin": "2027-01-12T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Montes de Oca-san Rafael",
+    "distritos": [
+     "Cartago- la Unión- San Rafael (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6226-006-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: los Guidos (parcial), Desamparados, San José",
+   "descripcion": "Mantenimiento de obras eléctricas. Número de suspensión: 6226-006-2027.",
+   "inicio": "2027-01-12T14:00:00Z",
+   "fin": "2027-01-12T22:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Desamparados",
+    "distritos": [
+     "los Guidos (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6205-002-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Pavas (parcial), Central, San José",
+   "descripcion": "Obras por contrato de redes eléctricas. Número de suspensión: 6205-002-2027.",
+   "inicio": "2027-01-08T13:30:00Z",
+   "fin": "2027-01-08T23:00:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Central",
+    "distritos": [
+     "Pavas (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "cnfl-6205-001-2027",
+   "tipo": "luz",
+   "titulo": "Corte de luz programado: Pavas (parcial), Central, San José",
+   "descripcion": "Obras por contrato de redes eléctricas. Número de suspensión: 6205-001-2027.",
+   "inicio": "2027-01-07T13:30:00Z",
+   "fin": "2027-01-07T23:30:00Z",
+   "severidad": null,
+   "zona": {
+    "provincia": "San José",
+    "canton": "Central",
+    "distritos": [
+     "Pavas (parcial)"
+    ],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "cnfl",
+    "url": "https://www.cnfl.go.cr/servicios/autogestion/suspensiones",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "rsn-sismo-31-de-diciembre-del-2026-1-51-am-mag-4-5-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 4,5 Mw, 31 de diciembre del 2026, 1:51 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 31 de diciembre del 2026. Hora Local: 1:51 am. Localización: 4 km al Este de Puerto Armuelles, Panama Coordenadas: 8,321 y -82,891. Profundidad: 3 km. Magnitud: 4,5 Mw. Intensidades: Sentido en: zona fronteriza sur con Panamá. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial). En esta l…",
+   "inicio": "2026-12-31T13:06:32Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-31-de-diciembre-del-2026-1-51-am-mag-4-5-mw",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "rsn-sismo-30-de-diciembre-del-2026-11-35-am-mag-3-6-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 3,6 Mw, 30 de diciembre del 2026, 11:35 am",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 30 de diciembre del 2026. Hora Local: 11:35 am. Localización: 4 km al Sureste de San Cristobal, Desamparados Coordenadas: 9,748 y -83,987. Profundidad: 11 km. Magnitud: 3,6 Mw. Intensidades: Sentido en: la Zona de los Santos y Cartago. Origen: Fallamiento en la corteza de las placas Caribe y Panamá (local o superficial).…",
+   "inicio": "2026-12-30T17:59:00Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-30-de-diciembre-del-2026-11-35-am-mag-3-6-mw",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "rsn-sismo-26-de-diciembre-del-2026-11-53-pm-mag-4-1-mw",
+   "tipo": "sismo",
+   "titulo": "Sismo sentido de magnitud 4,1 Mw, 26 de diciembre del 2026, 11:53 pm",
+   "descripcion": "INFORME DE SISMO (Esta localización ya ha sido revisada por la RSN). Fecha: 26 de diciembre del 2026. Hora Local: 11:53 pm. Localización: 52 km al Oeste de Cabo Velas, Guanacaste Coordenadas: 10,294 y -86,283. Profundidad: 24 km. Magnitud: 4,1 Mw. Intensidades: Sentido en: Tamarindo. Origen: Subducción de la placa Coco (interplaca y otros procesos superficiales En esta localización se pudieron h…",
+   "inicio": "2026-12-27T19:56:00Z",
+   "fin": null,
+   "severidad": null,
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "rsn",
+    "url": "https://rsn.ucr.ac.cr/index.php/actividad-sismica/ultimos-sismos/sismo-26-de-diciembre-del-2026-11-53-pm-mag-4-1-mw",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  },
+  {
+   "id": "gdacs-DR1027449",
+   "tipo": "clima",
+   "titulo": "Sequía que incluye a Costa Rica (alerta naranja de GDACS)",
+   "descripcion": "Resumen internacional de la ONU y la Unión Europea, en inglés: Drought is on going in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+   "inicio": "2026-05-21T00:00:00Z",
+   "fin": "2026-12-31T00:00:00Z",
+   "severidad": "moderada",
+   "zona": {
+    "provincia": null,
+    "canton": null,
+    "distritos": [],
+    "codigos": [],
+    "geometria": null
+   },
+   "fuente": {
+    "institucion": "gdacs",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449",
+    "recuperado": "2027-01-02T15:25:12Z"
+   },
+   "origen": "oficial",
+   "actualizado": "2027-01-02T15:25:12Z"
+  }
+ ]
+}
